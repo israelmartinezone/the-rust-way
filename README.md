@@ -1,2 +1,2 @@
-# the-rust-way
-The Rust Way - #TheRustWay
+# The Rust Way
+#TheRustWay
